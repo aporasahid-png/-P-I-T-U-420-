@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>হোম | পাইটু ৪২০</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">পাইটু <span>৪২০</span></a>
+        <div class="controls">
+            <select id="lang-switcher" class="control-select" onchange="changeLanguage(this.value)">
+                <option value="bn">🇧🇩 বাংলা</option>
+                <option value="en">🇺🇸 English</option>
+            </select>
+            <select id="theme-switcher" class="control-select" onchange="changeTheme(this.value)">
+                <option value="dark">🌙 ডার্ক</option>
+                <option value="light">☀️ লাইট</option>
+                <option value="royal">👑 রয়্যাল</option>
+            </select>
+            <a href="profile.html" id="header-profile-btn" class="nav-profile-btn"><img src="4820.jpg" alt="Avatar"><span>প্রোফাইল</span></a>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+        <nav id="main-nav">
+            <a href="index.html" class="active">হোম</a>
+            <a href="posts.html" class="">পোস্ট</a>
+            <a href="shop.html" class="">শপ</a>
+            <a href="payment.html" class="">পেমেন্ট</a>
+            <a href="tools.html" class="">টুলস</a>
+            <a href="chat.html" class="">গ্রুপ চ্যাট</a>
+            <a href="profile.html" class="">প্রোফাইল</a>
+            <a href="contact.html" class="">যোগাযোগ</a>
+        </nav>
+    </header>
+    <main>
+        <!-- নোটিশ বোর্ড -->
+        <div style="padding: 0 6%;">
+            <div class="notice-bar">
+                <div><strong>📢 নোটিশ বোর্ড:</strong> <span id="live-notice-text">লোড হচ্ছে...</span></div>
+                <a href="admin.html" class="badge" style="text-decoration:none;">অ্যাডমিন আপডেট</a>
+            </div>
+        </div>
+
+        <section class="hero">
+            <div class="hero-layout">
+                <div class="hero-text">
+                    <div class="domain-pills">
+                        <span class="pill">🌐 paitu420.com.bd</span>
+                        <span class="pill">🌐 paitu420.info.bd</span>
+                    </div>
+                    <h1>স্বাগতম <span>পাইটু ৪২০</span>-এর অফিশিয়াল ডিজিটাল প্ল্যাটফর্মে</h1>
+                    <p>এটি আমার ব্যক্তিগত ওয়েবসাইট, ব্লগ ও অনলাইন স্টোর। প্রতিটি সুবিধা আলাদা আলাদা পাতায় সুন্দরভাবে সাজানো রয়েছে।</p>
+                    <div class="btn-group">
+                        <a href="shop.html" class="btn btn-primary">🛒 প্রোডাক্ট শপ</a>
+                        <a href="chat.html" class="btn btn-secondary">💬 গ্রুপ চ্যাট</a>
+                        <a href="tools.html" class="btn btn-secondary">🧮 নোট ও ক্যালকুলেটর</a>
+                    </div>
+                </div>
+                <div class="hero-image-card">
+                    <img src="13395.jpg" alt="পাইটু ৪২০ হোম ব্যানার">
+                </div>
+            </div>
+        </section>
+
+        <!-- ওয়েবসাইট সম্পর্কে গুরুত্বপূর্ণ কথা -->
+        <section class="container" style="padding-bottom: 20px;">
+            <div class="important-box">
+                <h2>✨ আমাদের ওয়েবসাইট সম্পর্কে গুরুত্বপূর্ণ কথা</h2>
+                <p><strong>পাইটু ৪২০ (paitu420.com.bd / paitu420.info.bd)</strong> একটি বিশ্বস্ত ও ব্যবহারবান্ধব ব্যক্তিগত ডিজিটাল প্ল্যাটফর্ম। এখানে আপনার প্রতিটি তথ্য, প্রোফাইল ও লেনদেনের স্বচ্ছতা সর্বোচ্চ গুরুত্বের সাথে রক্ষা করা হয়। কোনো প্রোডাক্ট অর্ডার বা সাহায্যের প্রয়োজনে আমাদের <strong>গ্রুপ চ্যাট</strong> অথবা নিচের ডানদিকের <strong>Nova AI Help</strong> বাটনে যেকোনো সময় বার্তা পাঠাতে পারেন—আমরা দ্রুততম সময়ে সেবা দিতে প্রতিশ্রুতিবদ্ধ।</p>
+            </div>
+        </section>
+
+        <!-- কাস্টমার রিভিউ -->
+        <section class="container">
+            <h2 style="text-align: center; margin-bottom: 22px; font-size: 1.7rem;">⭐ ব্যবহারকারীদের রিভিউ</h2>
+            <div class="grid">
+                <div class="card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p style="margin-top: 8px;">"ওয়েবসাইটটির ডার্ক গ্লাসমরফিজম ডিজাইন অসাধারণ! মোবাইল থেকেও খুব দ্রুত ও সহজভাবে সব পেজ ব্যবহার করা যায়।"</p>
+                    </div>
+                    <strong>— সাকিব আল হাসান, ঢাকা</strong>
+                </div>
+                <div class="card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p style="margin-top: 8px;">"পেমেন্ট সিস্টেম এবং প্রোফাইল ভেরিফিকেশন ব্যবস্থা খুব পরিচ্ছন্ন। Nova AI হেল্প থাকায় যেকোনো প্রশ্নের উত্তর সাথে সাথেই পাওয়া যায়।"</p>
+                    </div>
+                    <strong>— তানজিলা আক্তার, চট্টগ্রাম</strong>
+                </div>
+                <div class="card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p style="margin-top: 8px;">"গ্রুপ চ্যাট ও নোটবুক-ক্যালকুলেটর ফিচারগুলো দারুণ কাজে আসে। এক জায়গায় এত সুন্দর সার্ভিস পেয়ে খুব ভালো লাগল।"</p>
+                    </div>
+                    <strong>— মেহেদী হাসান, সিলেট</strong>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© ২০২৬ <strong>পাইটু ৪২০ (Paitu 420)</strong> • সর্বস্বত্ব সংরক্ষিত</p>
+        <p style="margin-top: 6px;">
+            <a href="index.html">হোম</a> ·
+            <a href="tools.html">নোটবুক ও ক্যালকুলেটর</a> ·
+            <a href="chat.html">গ্রুপ চ্যাট</a> ·
+            <a href="profile.html">প্রোফাইল</a> ·
+            <a href="admin.html">অ্যাডমিন</a> ·
+            <a href="contact.html">যোগাযোগ</a>
+        </p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
